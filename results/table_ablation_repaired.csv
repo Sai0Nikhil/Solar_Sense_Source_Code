@@ -1,0 +1,7 @@
+Configuration,MAE (kW),RMSE (kW),nMAE (%),R2,Delta MAE vs M0 (%)
+M0: Lags Only,91.9,134.92,11.14,0.8416,0.0
+M1: M0 + Solar Geometry,98.16,145.33,11.9,0.8163,6.8
+M2: M1 + Clearness Index kt,40.22,58.78,4.87,0.9699,-56.2
+M3: M2 + LOIO Virtual Pyranometer,26.75,51.03,3.24,0.9773,-70.9
+M4: M3 + Thermal Dynamics,24.69,51.04,2.99,0.9773,-73.1
+M5: Full Champion (M4 + Ramp Diff),24.41,50.61,2.96,0.9777,-73.4

@@ -1,0 +1,41 @@
+Inv,Name,Metadata_Strings,Module_Type,Literal_Metadata_DC_kW,Observed_Max_AC_kW,Observed_99.5th_AC_kW,Status
+1,sga_inv_1,272,"Module 1 (300W, -0.45%/C)",1550.4,836.5,720.1,Active
+2,sga_inv_2,272,"Module 1 (300W, -0.45%/C)",1550.4,825.7,719.2,Active
+3,sga_inv_3,272,"Module 1 (300W, -0.45%/C)",1550.4,825.3,733.0,Active
+4,sga_inv_4,272,"Module 1 (300W, -0.45%/C)",1550.4,823.5,730.8,Active
+5,sga_inv_5,272,"Module 1 (300W, -0.45%/C)",1550.4,826.0,721.6,Active
+6,sga_inv_6,272,"Module 1 (300W, -0.45%/C)",1550.4,828.2,752.5,Active
+7,sga_inv_7,272,"Module 1 (300W, -0.45%/C)",1550.4,838.4,774.0,Active
+8,sga_inv_8,272,"Module 1 (300W, -0.45%/C)",1550.4,839.2,752.7,Active
+9,sga_inv_9,272,"Module 1 (300W, -0.45%/C)",1550.4,841.0,764.6,Active
+10,sga_inv_10,272,"Module 1 (300W, -0.45%/C)",1550.4,838.6,761.3,Active
+11,sga_inv_11,272,"Module 1 (300W, -0.45%/C)",1550.4,0.0,0.0,Offline (0 kW)
+12,sga_inv_12,272,"Module 1 (300W, -0.45%/C)",1550.4,0.0,0.0,Offline (0 kW)
+13,sga_inv_13,272,"Module 1 (300W, -0.45%/C)",1550.4,831.7,766.8,Active
+14,sga_inv_14,272,"Module 1 (300W, -0.45%/C)",1550.4,835.7,787.0,Active
+15,sga_inv_15,272,"Module 1 (300W, -0.45%/C)",1550.4,847.5,787.0,Active
+16,sga_inv_16,272,"Module 1 (300W, -0.45%/C)",1550.4,836.3,722.4,Active
+17,sga_inv_17,272,"Module 1 (300W, -0.45%/C)",1550.4,0.0,0.0,Offline (0 kW)
+18,sga_inv_18,272,"Module 1 (300W, -0.45%/C)",1550.4,0.0,0.0,Offline (0 kW)
+19,sga_inv_19,272,"Module 1 (300W, -0.45%/C)",1550.4,836.6,759.1,Active
+20,sga_inv_20,272,"Module 1 (300W, -0.45%/C)",1550.4,838.0,783.5,Active
+21,sga_inv_21,68,"Module 0 (295W, -0.28%/C)",381.1,827.2,756.7,Active
+22,sga_inv_22,68,"Module 0 (295W, -0.28%/C)",381.1,838.8,793.3,Active
+23,sga_inv_23,68,"Module 0 (295W, -0.28%/C)",381.1,0.0,0.0,Offline (0 kW)
+24,sga_inv_24,68,"Module 0 (295W, -0.28%/C)",381.1,0.0,0.0,Offline (0 kW)
+25,sga_inv_25,68,"Module 0 (295W, -0.28%/C)",381.1,828.0,768.5,Active
+26,sga_inv_26,68,"Module 0 (295W, -0.28%/C)",381.1,832.4,749.7,Active
+27,sga_inv_27,68,"Module 0 (295W, -0.28%/C)",381.1,837.0,760.9,Active
+28,sga_inv_28,68,"Module 0 (295W, -0.28%/C)",381.1,830.0,756.9,Active
+29,sga_inv_29,68,"Module 0 (295W, -0.28%/C)",381.1,829.1,742.9,Active
+30,sga_inv_30,68,"Module 0 (295W, -0.28%/C)",381.1,828.7,733.3,Active
+31,sga_inv_31,68,"Module 0 (295W, -0.28%/C)",381.1,840.5,756.6,Active
+32,sga_inv_32,68,"Module 0 (295W, -0.28%/C)",381.1,838.7,765.2,Active
+33,sga_inv_33,68,"Module 0 (295W, -0.28%/C)",381.1,845.9,740.3,Active
+34,sga_inv_34,68,"Module 0 (295W, -0.28%/C)",381.1,830.1,736.5,Active
+35,sga_inv_35,68,"Module 0 (295W, -0.28%/C)",381.1,831.6,739.0,Active
+36,sga_inv_36,68,"Module 0 (295W, -0.28%/C)",381.1,831.6,727.3,Active
+37,sga_inv_37,68,"Module 0 (295W, -0.28%/C)",381.1,828.8,720.6,Active
+38,sga_inv_38,68,"Module 0 (295W, -0.28%/C)",381.1,829.5,730.8,Active
+39,sga_inv_39,68,"Module 0 (295W, -0.28%/C)",381.1,0.0,0.0,Offline (0 kW)
+40,sga_inv_40,68,"Module 0 (295W, -0.28%/C)",381.1,0.0,0.0,Offline (0 kW)

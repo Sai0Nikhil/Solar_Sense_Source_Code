@@ -1,0 +1,8 @@
+Arm,Target Leakage?,Irr RMSE (W/m2),MAE (kW),nMAE Nom (%),nMAE Peak (%),RMSE (kW),nRMSE Peak (%),R2
+Arm (a): Ground Truth Pyranometer,No (Reference),0.0,28.3,3.43,2.01,51.33,3.64,0.9771
+Arm (b): Self Inversion (Target Leakage),Yes (Target Leakage),52.6,9.74,1.18,0.69,17.13,1.21,0.9974
+Arm (c1): Causal LOCF Persistence,No,145.51,122.2,14.81,8.66,182.07,12.9,0.7116
+Arm (c2): Causal kt-Persistence,No,131.43,106.48,12.91,7.55,166.56,11.8,0.7587
+Arm (d): Lagged Own Power Only (Blind),No (Blind to Irradiance),N/A,93.46,11.33,6.62,139.78,9.91,0.83
+Arm (e): LOIO Virtual Irradiance (Ours),No (Target Excluded),23.78,24.11,2.92,1.71,50.48,3.58,0.9778
+Arm (f): Peer-Median AC Power (No Physics),No,N/A,23.24,2.82,1.65,48.2,3.42,0.9798

@@ -1,0 +1,18 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Raw SCADA CSV datasets & binary artifacts (keep excluded for size and CC BY-NC-SA compliance)
+*.joblib
+*.pkl
+Plant_*_Data.csv
+9069_*.csv
+
+# OS / Editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/

@@ -1,0 +1,6 @@
+Condition,Severity,Fleet IPI Recall (%),Static Threshold Recall (%),Fleet IPI False Alarms (%)
+5% Partial String Deficit,Factor = 0.95,20.2%,32.8%,1.7%
+10% Partial String Deficit,Factor = 0.9,98.6%,39.4%,1.6%
+20% Partial String Deficit,Factor = 0.8,100.0%,58.6%,1.3%
+Acute 4h Midday Contactor Trip,Factor = 0.0,100.0%,100.0%,1.2%
+Overcast Cloud Transient (-60% fleet),-60% fleet dip,Rejection: 100%,False Alarm: 100.0%,1.2%

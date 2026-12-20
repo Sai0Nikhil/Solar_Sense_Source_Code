@@ -1,0 +1,2 @@
+Dataset,Test Samples (N),MAE (kW),RMSE (kW),nMAE (%),nRMSE (%),R2
+Plant 2 (Holdout),7348,59.09,122.4,7.16,14.84,0.8263

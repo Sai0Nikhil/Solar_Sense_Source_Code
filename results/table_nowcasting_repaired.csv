@@ -1,0 +1,6 @@
+Model,MAE (kW),RMSE (kW),nMAE (%),nRMSE (%),R2,DM Test vs Champion
+HistGradientBoosting (Champion),24.41,50.61,2.96,6.13,0.9777,Reference (Champion)
+Random Forest,27.34,52.46,3.31,6.36,0.9761,DM = 6.51 (p = < 10^-4)
+Ridge Linear Regression,26.41,62.15,3.2,7.53,0.9664,DM = 3.94 (p = < 10^-4)
+Clear-Sky Persistence,92.82,136.44,11.25,16.54,0.8381,DM = 27.87 (p = < 10^-4)
+Naive Persistence,102.73,143.26,12.45,17.36,0.8215,DM = 31.49 (p = < 10^-4)
